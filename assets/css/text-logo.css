@@ -1,0 +1,60 @@
+/* Text Logo Styles */
+.text-logo {
+    font-family: var(--title-font);
+    font-weight: 800;
+    font-size: 32px;
+    line-height: 1;
+    color: #ffffff;
+    text-transform: uppercase;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.text-logo span {
+    color: var(--secondary-color);
+}
+
+/* Specific Adjustments */
+
+/* Header Logo (on Red Background) */
+.main-header .logo-box .text-logo {
+    color: #ffffff;
+}
+
+.main-header .logo-box .text-logo span {
+    color: #ffffff;
+    opacity: 0.8;
+}
+
+/* Sticky Header Logo (on White Background) */
+.sticky-header .logo-box .text-logo {
+    color: var(--theme-color);
+    /* Red 'BSCA' */
+}
+
+.sticky-header .logo-box .text-logo span {
+    color: var(--secondary-color);
+    /* Blue 'Bank' */
+}
+
+/* Mobile Menu Logo (on White Background) */
+.mobile-menu .nav-logo .text-logo {
+    color: var(--theme-color);
+    /* Red 'BSCA' */
+}
+
+.mobile-menu .nav-logo .text-logo span {
+    color: var(--secondary-color);
+    /* Blue 'Bank' */
+}
+
+/* Footer Logo (on Dark Background) */
+.main-footer .footer-logo .text-logo {
+    font-size: 40px;
+    color: #ffffff;
+}
+
+.main-footer .footer-logo .text-logo span {
+    color: var(--theme-color);
+    /* Red 'Bank' in footer */
+}

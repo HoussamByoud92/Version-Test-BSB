@@ -1,0 +1,113 @@
+/* Logo Fixes */
+
+/* Header Logo Box - Pink Background */
+.main-header .outer-box .logo-box,
+.main-header .outer-box .logo-box .shape,
+.main-header .outer-box .logo-box:after,
+.main-header .outer-box .logo-box:before {
+    background: #FFC0CB !important;
+}
+
+/* Reduce Logo Box Height but Keep Overlap */
+.main-header .outer-box .logo-box {
+    padding: 20px 90px 20px 0px !important;
+    margin-top: -90px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    height: 180px !important;
+    /* Set a fixed height to ensure overlap logic is stable */
+}
+
+.main-header .outer-box .logo-box .logo {
+    margin: 0 !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+/* Header Top - Blue Background */
+.header-top {
+    background: #044396 !important;
+}
+
+/* Header Logo Image - Transparent */
+.main-header .outer-box .logo-box .logo img {
+    max-width: 220px;
+    background: transparent !important;
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* Footer Logo Image - Transparent */
+.footer-widget .footer-logo img {
+    max-width: 200px;
+    background: transparent !important;
+    padding: 0;
+    border-radius: 0;
+}
+
+/* Mobile Menu Logo - Transparent (Assuming white menu background) */
+.mobile-menu .nav-logo img {
+    max-width: 200px;
+    background: transparent !important;
+    padding: 0;
+    border-radius: 0;
+}
+
+/* Sticky Header Logo - Transparent */
+.sticky-header .outer-box .logo-box .logo img {
+    max-width: 180px;
+    background: transparent !important;
+    padding: 0;
+    border-radius: 0;
+}
+
+/* Reduce Second Header Height */
+.main-menu .navigation>li>a {
+    padding-top: 25px !important;
+    padding-bottom: 25px !important;
+}
+
+/* Sticky Header Fixes */
+.main-header .sticky-header .outer-box .logo-box {
+    margin-top: 0px !important;
+    padding: 10px 0px 10px 0px !important;
+    /* Remove huge padding */
+    background: transparent !important;
+    /* Remove pink background if desired, or keep it small */
+    display: block !important;
+    /* Reset flex if needed, or keep flex but adjust alignment */
+    height: auto !important;
+}
+
+.main-header .sticky-header .outer-box .logo-box .shape,
+.main-header .sticky-header .outer-box .logo-box:before,
+.main-header .sticky-header .outer-box .logo-box:after {
+    display: none !important;
+    /* Hide the pink shapes in sticky mode if they look bad */
+}
+
+/* Ensure logo is visible and sized correctly in sticky header */
+.sticky-header .outer-box .logo-box .logo img {
+    max-width: 150px !important;
+    background: transparent !important;
+    padding: 0;
+    margin: 0;
+}
+
+/* Footer Address Color */
+.main-footer .footer-widget .info-list li {
+    color: #ffffff !important;
+}
+
+.main-footer .footer-widget .info-list li a {
+    color: #ffffff !important;
+}
+
+.main-footer .footer-widget .info-list li i {
+    color: #ffffff !important;
+}
