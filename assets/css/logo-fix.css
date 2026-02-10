@@ -5,7 +5,7 @@
 .main-header .outer-box .logo-box .shape,
 .main-header .outer-box .logo-box:after,
 .main-header .outer-box .logo-box:before {
-    background: #FFC0CB !important;
+    background: #ffffff !important;
 }
 
 /* Reduce Logo Box Height but Keep Overlap */
@@ -99,15 +99,67 @@
     margin: 0;
 }
 
-/* Footer Address Color */
+/* Footer Address Color (Reactivated as dark for light background) */
 .main-footer .footer-widget .info-list li {
-    color: #ffffff !important;
+    color: #141417 !important;
 }
 
 .main-footer .footer-widget .info-list li a {
-    color: #ffffff !important;
+    color: #141417 !important;
 }
 
 .main-footer .footer-widget .info-list li i {
+    color: #044396 !important;
+    /* BSCA Blue for icons */
+}
+
+/* Light Footer Background Fixes */
+.main-footer {
+    background: #f6f6f6 !important;
+}
+
+.main-footer .widget-section {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1) !important;
+}
+
+.main-footer .widget-title h4 {
+    color: #044396 !important;
+    /* BSCA Blue for headings */
+}
+
+.main-footer p,
+.main-footer .logo-widget p,
+.main-footer .links-widget .links-list li a,
+.main-footer .footer-bottom p {
+    color: #141417 !important;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    background: #ffffff !important;
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Social Links Adjustment */
+.main-footer .social-links li a {
+    color: #141417 !important;
+    background: rgba(4, 67, 150, 0.1) !important;
+    /* Soft BSCA Blue background */
+}
+
+.main-footer .social-links li a:hover {
     color: #ffffff !important;
+    background: #044396 !important;
+}
+
+/* Links List Dots */
+.main-footer .links-widget .links-list li a:before {
+    background: #044396 !important;
+}
+
+/* Input Fields in Footer */
+.main-footer .contact-widget .form-inner .form-group .nice-select,
+.main-footer .contact-widget .form-inner .form-group input[type='text'] {
+    border: 1px solid rgba(0, 0, 0, 0.1) !important;
+    color: #141417 !important;
 }
